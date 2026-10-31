@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyBuddy - AI Study Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>StudyBuddy</h1>
+        <p>Your Personal AI Study Assistant</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Welcome to StudyBuddy!</h2>
+            <p>
+                Learn smarter, understand better and prepare
+                for your exams with AI assistance.
+            </p>
+        </section>
+
+        <section class="features">
+
+            <!-- AI Study Assistant -->
+            <div class="card">
+                <h2>AI Study Assistant</h2>
+
+                <p>Ask academic questions and get answers.</p>
+
+                <textarea id="question"
+                    placeholder="Enter your question..."></textarea>
+
+                <button onclick="askQuestion()">
+                    Ask StudyBuddy
+                </button>
+
+                <div id="answer" class="result"></div>
+            </div>
+
+
+            <!-- Notes Summarizer -->
+            <div class="card">
+                <h2>Notes Summarizer</h2>
+
+                <p>Convert lengthy notes into short summaries.</p>
+
+                <textarea id="notes"
+                    placeholder="Paste your study notes here..."></textarea>
+
+                <button onclick="summarizeNotes()">
+                    Summarize Notes
+                </button>
+
+                <div id="summary" class="result"></div>
+            </div>
+
+
+            <!-- Quiz Generator -->
+            <div class="card">
+                <h2>Quiz Generator</h2>
+
+                <p>Generate practice questions from any topic.</p>
+
+                <input type="text"
+                    id="topic"
+                    placeholder="Enter a topic...">
+
+                <button onclick="generateQuiz()">
+                    Generate Quiz
+                </button>
+
+                <div id="quiz" class="result"></div>
+            </div>
+
+
+            <!-- Study Planner -->
+            <div class="card">
+                <h2>Study Planner</h2>
+
+                <p>Create a study plan for your subjects.</p>
+
+                <textarea id="subjects"
+                    placeholder="Enter subjects separated by commas..."></textarea>
+
+                <input type="number"
+                    id="hours"
+                    placeholder="Available study hours">
+
+                <button onclick="generatePlan()">
+                    Create Study Plan
+                </button>
+
+                <div id="plan" class="result"></div>
+            </div>
+
+
+            <!-- Doubt Solver -->
+            <div class="card">
+                <h2>Doubt Solver</h2>
+
+                <p>Get step-by-step explanations for difficult concepts.</p>
+
+                <textarea id="doubt"
+                    placeholder="Enter your doubt..."></textarea>
+
+                <button onclick="solveDoubt()">
+                    Solve My Doubt
+                </button>
+
+                <div id="solution" class="result"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>StudyBuddy | AI-Powered Learning Assistant</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
